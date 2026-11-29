@@ -104,6 +104,14 @@
 
 [Посмотреть случай ↗](https://vasilico.ru/sovety/ne-otkruchivaetsya-kolba-filtra-zamena-kartridzha/)
 
+СОВЕТ
+
+## [Как почистить душевой трап от волос и налёта](https://vasilico.ru/sovety/kak-pochistit-dushevoy-trap/)
+
+Как снять решётку, убрать волосы под ней и промыть душевой трап. Четыре шага с рисунками.
+
+[Прочитать совет ↗](https://vasilico.ru/sovety/kak-pochistit-dushevoy-trap/)
+
 ПРАКТИКА
 
 ## [Из скважины идёт горячая вода](https://vasilico.ru/sovety/goryachaya-voda-iz-skvazhiny/)
