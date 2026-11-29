@@ -37,7 +37,12 @@ for(const p of pages){const html=read(p.path==='/'?'index.html':p.path.slice(1)+
   ['вода еле течёт из крана','kak-pochistit-aerator'],
   ['аэрат','kak-pochistit-aerator'],
   ['стиралка долго набирает воду','kak-pochistit-setku-stiralnoy-mashiny'],
-  ['не откручивается колба фильтра','kak-zamenit-kartridzh-magistralnogo-filtra']
+  ['не откручивается колба фильтра','kak-zamenit-kartridzh-magistralnogo-filtra'],
+  ['унитаз сам подливает воду','unitaz-sam-podlivaet-vodu'],
+  ['душевая лейка бьёт вбок','leyka-dusha-byot-vbok'],
+  ['под раковиной мокро','voda-pod-rakovinoy'],
+  ['пахнет канализацией после простоя','pahnet-iz-sliva-posle-prostoya'],
+  ['кран гудит при открытии','kran-gudit-pri-vklyuchenii']
  ];
  for(const [query,slug] of diySearchCases){
   const url='/sovety/'+slug+'/';

@@ -43,7 +43,7 @@ while(size!==reachable.size){size=reachable.size;for(const p of catalogue.pages.
 for(const p of catalogue.pages)check(p.path==='/t3/'||reachable.has(p.url),'Orphan public page '+p.path);
 const robots=fs.readFileSync(path.join(root,'robots.txt'),'utf8');check(robots.includes('Sitemap: '+origin+'/sitemap.xml'),'Robots sitemap');
 for(const s of ['/statistika/','/chek/','/analytics/'])check(robots.includes('Disallow: '+s),'Technical exclusion '+s);
-check(!sitemapUrls.some(u=>/\/statistika\/|\/chek\/|protechka|slabyy-napor|voda-pod-rakovinoy/.test(u)),'Excluded page leaked into sitemap');
+check(!sitemapUrls.some(u=>/\/statistika\/|\/chek\/|protechka|slabyy-napor/.test(u)),'Excluded page leaked into sitemap');
 check(fs.readFileSync(path.join(root,'404.html'),'utf8').includes('noindex'),'404 noindex');
 const report={status:errors.length?'failed':'passed',pages:catalogue.pages.length,links,resources,errors,warnings:[...new Set(warnings)]};
 fs.mkdirSync(path.join(root,'.reports'),{recursive:true});fs.writeFileSync(path.join(root,'.reports/seo-check.json'),JSON.stringify(report,null,2)+'\n');

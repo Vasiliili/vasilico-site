@@ -168,7 +168,7 @@
     "lastmod": "2026-11-03"
   },
   "/sovety/": {
-    "hash": "831230577e6db72a0b3f21fa7b4a437344dab30c67401b908182cd32cbc1e308",
+    "hash": "e74054799ff3e7a47aa58e1402f544bad12b8ffe003e96badf4fdb757acdbdbb",
     "lastmod": "2026-11-29"
   },
   "/sovety/instrumenty-mastera/": {
@@ -211,6 +211,14 @@
     "hash": "1b455132754a20181834760e3fea8abc2027050b2d72601c947b8d468206ac84",
     "lastmod": "2026-11-29"
   },
+  "/sovety/kran-gudit-pri-vklyuchenii/": {
+    "hash": "b2ac2bcc0a5ad64385e61aca355e6f1deca656c6e5a4cd788a2edf06ba893ded",
+    "lastmod": "2026-11-29"
+  },
+  "/sovety/leyka-dusha-byot-vbok/": {
+    "hash": "5ce2542eaa5662ff6fa6e77126b15df8538cc5cd1b3de67bad84d8cc7523b5fc",
+    "lastmod": "2026-11-29"
+  },
   "/sovety/nasos-grundfos-gudit-kondensator/": {
     "hash": "cb5f804f83d1fa147c6a298ab622dd65f89b408faa1a2530c712835e248b5648",
     "lastmod": "2026-11-05"
@@ -218,6 +226,10 @@
   "/sovety/ne-otkruchivaetsya-kolba-filtra-zamena-kartridzha/": {
     "hash": "e8757d06fe7db0c25085cff30ec1e9fdfccebff589d0515a138ab9e2bda3bd64",
     "lastmod": "2026-10-28"
+  },
+  "/sovety/pahnet-iz-sliva-posle-prostoya/": {
+    "hash": "1603a52dce8c12c5ac292b1b4d3f43ba03e3f072dddbb597f783f4abe8154a2c",
+    "lastmod": "2026-11-29"
   },
   "/sovety/ploho-uhodit-voda-iz-rakoviny-vanny-dusha/": {
     "hash": "01ed4ecdf46e1cca7d348176344105a0c5d72e2535404ff42328e5b6581c50c2",
@@ -255,9 +267,17 @@
     "hash": "b7299ebb649ad1c29a873afa14c66e9e9bbec2ed07d2d800d5a7a6f8975d500c",
     "lastmod": "2026-11-15"
   },
+  "/sovety/unitaz-sam-podlivaet-vodu/": {
+    "hash": "3ea946ad3d9c9a8b23c82f3f6df44a5641b751edc6c02e432f3c253a45f9596e",
+    "lastmod": "2026-11-29"
+  },
   "/sovety/voda-i-kanalizaciya-dlya-domashney-parikmaherskoy/": {
     "hash": "e98f9ecbdc7c4db8cfdf6e40854c180c1799ab1db788775660715c8be4b48ebe",
     "lastmod": "2026-11-05"
+  },
+  "/sovety/voda-pod-rakovinoy/": {
+    "hash": "526fe02109cd0ce65511c9a0f941fa7bea6feda5f674d0beea1725f0aa535199",
+    "lastmod": "2026-11-29"
   },
   "/sovety/vvodnoy-kran-v-kolodce-ulichnyy-otvod/": {
     "hash": "0655b80d09bf3a148242786738f752e72b627809ba7ef51ba493a9db6c105651",

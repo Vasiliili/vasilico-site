@@ -16,6 +16,11 @@
 - [Вода из крана стала еле течь. Как почистить аэратор](https://vasilico.ru/sovety/kak-pochistit-aerator/)
 - [Стиральная машина медленно набирает воду. Как проверить сеточку](https://vasilico.ru/sovety/kak-pochistit-setku-stiralnoy-mashiny/)
 - [Не откручивается колба фильтра. Как сбросить давление и заменить картридж](https://vasilico.ru/sovety/kak-zamenit-kartridzh-magistralnogo-filtra/)
+- [Унитаз сам подливает воду: как проверить бачок](https://vasilico.ru/sovety/unitaz-sam-podlivaet-vodu/)
+- [Душевая лейка бьёт вбок: как прочистить сопла](https://vasilico.ru/sovety/leyka-dusha-byot-vbok/)
+- [Под раковиной мокро: откуда капает](https://vasilico.ru/sovety/voda-pod-rakovinoy/)
+- [Пахнет канализацией после простоя: проверьте воду в затворе](https://vasilico.ru/sovety/pahnet-iz-sliva-posle-prostoya/)
+- [Кран гудит при открытии: что проверить дома](https://vasilico.ru/sovety/kran-gudit-pri-vklyuchenii/)
 - [Как почистить душевой трап от волос и налёта](https://vasilico.ru/sovety/kak-pochistit-dushevoy-trap/)
 
 ПРАКТИКА
@@ -529,6 +534,46 @@
 Как перекрыть кран перед магистральным фильтром, сбросить давление через открытый выход и заменить картридж.
 
 [Прочитать совет ↗](https://vasilico.ru/sovety/kak-zamenit-kartridzh-magistralnogo-filtra/)
+
+СОВЕТ
+
+## [Унитаз сам подливает воду: как проверить бачок](https://vasilico.ru/sovety/unitaz-sam-podlivaet-vodu/)
+
+Проверка бачка пищевым красителем. Как отличить утечку при нормальном уровне воды от перелива.
+
+[Прочитать совет ↗](https://vasilico.ru/sovety/unitaz-sam-podlivaet-vodu/)
+
+СОВЕТ
+
+## [Душевая лейка бьёт вбок: как прочистить сопла](https://vasilico.ru/sovety/leyka-dusha-byot-vbok/)
+
+Как очистить сопла лейки и проверить, хорошо ли вода проходит через душевой шланг.
+
+[Прочитать совет ↗](https://vasilico.ru/sovety/leyka-dusha-byot-vbok/)
+
+СОВЕТ
+
+## [Под раковиной мокро: откуда капает](https://vasilico.ru/sovety/voda-pod-rakovinoy/)
+
+Как сухой салфеткой проверить подводку, выпуск и сифон и найти первую каплю под раковиной.
+
+[Прочитать совет ↗](https://vasilico.ru/sovety/voda-pod-rakovinoy/)
+
+СОВЕТ
+
+## [Пахнет канализацией после простоя: проверьте воду в затворе](https://vasilico.ru/sovety/pahnet-iz-sliva-posle-prostoya/)
+
+Почему пахнет из редко используемого слива, как наполнить гидрозатвор водой и что проверить, если запах вернулся.
+
+[Прочитать совет ↗](https://vasilico.ru/sovety/pahnet-iz-sliva-posle-prostoya/)
+
+СОВЕТ
+
+## [Кран гудит при открытии: что проверить дома](https://vasilico.ru/sovety/kran-gudit-pri-vklyuchenii/)
+
+Как по очереди проверить горячую и холодную воду и понять, гудит один смеситель или несколько кранов.
+
+[Прочитать совет ↗](https://vasilico.ru/sovety/kran-gudit-pri-vklyuchenii/)
 
 РАЗБОР
 
