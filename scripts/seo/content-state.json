@@ -168,7 +168,7 @@
     "lastmod": "2026-11-03"
   },
   "/sovety/": {
-    "hash": "1e1166a477eb73313b1d72a94195982fb24b1c04f793521ea274001a0e046abd",
+    "hash": "831230577e6db72a0b3f21fa7b4a437344dab30c67401b908182cd32cbc1e308",
     "lastmod": "2026-11-29"
   },
   "/sovety/instrumenty-mastera/": {
@@ -179,13 +179,37 @@
     "hash": "0e9e501d9cdbb0508cc76eaf50097672c7434b9ab1894e1b5a0fea959aa93ad7",
     "lastmod": "2026-11-25"
   },
+  "/sovety/kak-pochistit-aerator/": {
+    "hash": "9b7b359a20e33d56a995978a4cd4353040a52beff83eccdf7ce7861ab4b5f6aa",
+    "lastmod": "2026-11-29"
+  },
   "/sovety/kak-pochistit-dushevoy-trap/": {
     "hash": "6634f72733fbf240c3de034d2fe49fc85ddd563788dc39289d9abfbd752b824d",
+    "lastmod": "2026-11-29"
+  },
+  "/sovety/kak-pochistit-setku-stiralnoy-mashiny/": {
+    "hash": "23e51e092300d028560fc59e5a7ba1c69d1b06dcb1b35a1f085935e821234d6a",
+    "lastmod": "2026-11-29"
+  },
+  "/sovety/kak-podkachat-gidroakkumulyator/": {
+    "hash": "791bdaed75a595d9ed7ebd1b548d7893497e2ea7e09cee4efa0bc1a7f190b8ef",
+    "lastmod": "2026-11-29"
+  },
+  "/sovety/kak-prochistit-sifon-rakoviny/": {
+    "hash": "3139e183d57a9bdf4eb84d8369c38dde0433c341a70916fe5b16550a8a35d5d4",
     "lastmod": "2026-11-29"
   },
   "/sovety/kak-samostoyatelno-zamenit-unitaz/": {
     "hash": "18650e260039a5246dff98b31794badb2652b2b96ac793511a494f5d7c1ad27e",
     "lastmod": "2026-11-03"
+  },
+  "/sovety/kak-zamenit-kartridzh-magistralnogo-filtra/": {
+    "hash": "d518c1d1be726afe48060db99e0b521a872ff0dcd107b0ccf557c8d38245a093",
+    "lastmod": "2026-11-29"
+  },
+  "/sovety/kak-zapustit-cirkulyacionnyy-nasos-posle-prostoya/": {
+    "hash": "1b455132754a20181834760e3fea8abc2027050b2d72601c947b8d468206ac84",
+    "lastmod": "2026-11-29"
   },
   "/sovety/nasos-grundfos-gudit-kondensator/": {
     "hash": "cb5f804f83d1fa147c6a298ab622dd65f89b408faa1a2530c712835e248b5648",

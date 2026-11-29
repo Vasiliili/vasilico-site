@@ -30,6 +30,20 @@ for(const p of pages){const html=read(p.path==='/'?'index.html':p.path.slice(1)+
   input.dispatchEvent(new w.Event('input',{bubbles:true}));
   return [...w.document.querySelectorAll('#site-search-list a.search-row')].map(a=>a.getAttribute('href'));
  };
+ const diySearchCases=[
+  ['насос часто щелкает','kak-podkachat-gidroakkumulyator'],
+  ['насос отопления гудит после лета','kak-zapustit-cirkulyacionnyy-nasos-posle-prostoya'],
+  ['раковина плохо сливает воду','kak-prochistit-sifon-rakoviny'],
+  ['вода еле течёт из крана','kak-pochistit-aerator'],
+  ['аэрат','kak-pochistit-aerator'],
+  ['стиралка долго набирает воду','kak-pochistit-setku-stiralnoy-mashiny'],
+  ['не откручивается колба фильтра','kak-zamenit-kartridzh-magistralnogo-filtra']
+ ];
+ for(const [query,slug] of diySearchCases){
+  const url='/sovety/'+slug+'/';
+  assert(searchLinks(query).slice(0,3).includes(url),'Find DIY article among first results: '+query);
+  assert(read(url.slice(1)+'index.html').includes('href="/sovety/#santehnika-svoimi-rukami"'),'Open DIY article from search: '+url);
+ }
  assert(searchLinks('цирку').includes('/sovety/zamena-cirkulyacionnogo-nasosa/'),'Partial word updates the visible list');
  assert(searchLinks('разводным ключом').includes('/sovety/kak-samostoyatelno-zamenit-unitaz/'),'Inflected phrase found in the article text');
  assert(!searchLinks('ключ').includes('/raboty/skvazhinnyy-nasos-ne-otklyuchaetsya/'),'Key query ignores verb substrings');

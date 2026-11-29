@@ -8,6 +8,16 @@
 
 # Что у вас случилось?
 
+## Починить сантехнику своими руками
+
+- [Как подкачать воздух в баке насосной станции](https://vasilico.ru/sovety/kak-podkachat-gidroakkumulyator/)
+- [Как запустить циркуляционный насос после летнего простоя](https://vasilico.ru/sovety/kak-zapustit-cirkulyacionnyy-nasos-posle-prostoya/)
+- [Как прочистить сифон под раковиной](https://vasilico.ru/sovety/kak-prochistit-sifon-rakoviny/)
+- [Вода из крана стала еле течь. Как почистить аэратор](https://vasilico.ru/sovety/kak-pochistit-aerator/)
+- [Стиральная машина медленно набирает воду. Как проверить сеточку](https://vasilico.ru/sovety/kak-pochistit-setku-stiralnoy-mashiny/)
+- [Не откручивается колба фильтра. Как сбросить давление и заменить картридж](https://vasilico.ru/sovety/kak-zamenit-kartridzh-magistralnogo-filtra/)
+- [Как почистить душевой трап от волос и налёта](https://vasilico.ru/sovety/kak-pochistit-dushevoy-trap/)
+
 ПРАКТИКА
 
 ## [Почему скважинный насос не отключается или включается сам](https://vasilico.ru/raboty/skvazhinnyy-nasos-ne-otklyuchaetsya/)
@@ -471,6 +481,54 @@
 Пришлите фото или покажите проблему по видеосвязи: помогу разобраться без выезда, если это возможно.
 
 [Посмотреть случай ↗](https://vasilico.ru/sovety/distancionnaya-pomoshch-santehnika/)
+
+СОВЕТ
+
+## [Как подкачать воздух в баке насосной станции](https://vasilico.ru/sovety/kak-podkachat-gidroakkumulyator/)
+
+Что проверить, если насос часто щёлкает, как вытеснить воду из бака, проверить золотник и выставить давление воздуха.
+
+[Прочитать совет ↗](https://vasilico.ru/sovety/kak-podkachat-gidroakkumulyator/)
+
+СОВЕТ
+
+## [Как запустить циркуляционный насос после летнего простоя](https://vasilico.ru/sovety/kak-zapustit-cirkulyacionnyy-nasos-posle-prostoya/)
+
+Что делать, если после лета насос отопления гудит, а вал не крутится. Где искать смотровую пробку и как проверить циркуляцию.
+
+[Прочитать совет ↗](https://vasilico.ru/sovety/kak-zapustit-cirkulyacionnyy-nasos-posle-prostoya/)
+
+СОВЕТ
+
+## [Как прочистить сифон под раковиной](https://vasilico.ru/sovety/kak-prochistit-sifon-rakoviny/)
+
+Как снять нижний стакан бутылочного сифона, убрать засор, вернуть прокладку и проверить, сухо ли после сборки.
+
+[Прочитать совет ↗](https://vasilico.ru/sovety/kak-prochistit-sifon-rakoviny/)
+
+СОВЕТ
+
+## [Вода из крана стала еле течь. Как почистить аэратор](https://vasilico.ru/sovety/kak-pochistit-aerator/)
+
+Как снять сеточку с крана, проверить струю без насадки и промыть аэратор.
+
+[Прочитать совет ↗](https://vasilico.ru/sovety/kak-pochistit-aerator/)
+
+СОВЕТ
+
+## [Стиральная машина медленно набирает воду. Как проверить сеточку](https://vasilico.ru/sovety/kak-pochistit-setku-stiralnoy-mashiny/)
+
+Как перекрыть воду, найти входную сеточку стиральной машины, промыть её и проверить соединение шланга.
+
+[Прочитать совет ↗](https://vasilico.ru/sovety/kak-pochistit-setku-stiralnoy-mashiny/)
+
+СОВЕТ
+
+## [Не откручивается колба фильтра. Как сбросить давление и заменить картридж](https://vasilico.ru/sovety/kak-zamenit-kartridzh-magistralnogo-filtra/)
+
+Как перекрыть кран перед магистральным фильтром, сбросить давление через открытый выход и заменить картридж.
+
+[Прочитать совет ↗](https://vasilico.ru/sovety/kak-zamenit-kartridzh-magistralnogo-filtra/)
 
 РАЗБОР
 
