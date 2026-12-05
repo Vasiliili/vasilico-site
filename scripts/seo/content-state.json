@@ -8,16 +8,16 @@
     "lastmod": "2026-11-25"
   },
   "/chto-sluchilos/": {
-    "hash": "5ac0ffe264068d9f96c84df061278ffa870ee938a5a0960695891b906a8ef35e",
-    "lastmod": "2026-11-27"
+    "hash": "17059cbe1ff4f13121b35926cd9bcacfe14107bfe402525f147a680aee073481",
+    "lastmod": "2026-12-05"
   },
   "/gde-kupit-santehniku/": {
     "hash": "915e312ba65c698671453f2e9427c54bbb1aa465de673464331ff92f8975fee0",
     "lastmod": "2026-11-25"
   },
   "/": {
-    "hash": "1c75400e1b78aac7f67dcefa3b866c37c1114ef486af0c2e185e4af2a30d24f7",
-    "lastmod": "2026-11-27"
+    "hash": "d6cbab4f13bf6df025029f5866ecc5a8e9bcce27e6c743e0775e350047a22efe",
+    "lastmod": "2026-12-05"
   },
   "/kalkulyator/": {
     "hash": "731cbc44c97196ccc27d4fb30707eee3a53884b46ebf359d80902ce41470860f",
@@ -50,6 +50,10 @@
   "/podbor-vodonagrevatelya/": {
     "hash": "29e90daa084565d12117ce8bbaa8c84c76723c764cc224abf88b171c093dae12",
     "lastmod": "2026-11-25"
+  },
+  "/pomoshch-izdaleka/": {
+    "hash": "aabc7b7cc9c77882a04aa49f98eca5282eee4b115383f995411874e428fba29f",
+    "lastmod": "2026-12-05"
   },
   "/raboty/": {
     "hash": "51596589084dcccdc42cf4b1294d4cd20bfbcb94f498fd2340a81665af113fbe",
@@ -348,7 +352,7 @@
     "lastmod": "2026-11-25"
   },
   "/uslugi/": {
-    "hash": "e179a8f8b9b895c216d2225d87d16d0f339d6a9ea41eb47fbbe8992ff23375b8",
-    "lastmod": "2026-11-25"
+    "hash": "4881dd9de6a0296d4cc0fc28c8a265781f222fd479623b43dc104f120759d260",
+    "lastmod": "2026-12-05"
   }
 }

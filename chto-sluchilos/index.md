@@ -33,6 +33,8 @@
 
 - [Вода еле течёт.](https://vasilico.ru/uslugi/5/)
 
+- [Хочу вызвать мастера из другого города для близких или квартирантов.](https://vasilico.ru/pomoshch-izdaleka/)
+
 - [На кухне вода есть, а в ванной еле течёт.](https://vasilico.ru/sovety/santehnik-dlya-roditeley-novotitarovskaya/)
 
 - [Фильтр под мойкой не откручивается.](https://vasilico.ru/sovety/ne-otkruchivaetsya-kolba-filtra-zamena-kartridzha/)
@@ -90,6 +92,8 @@
 - [Ищу сантехника на дом.](https://vasilico.ru/kontakty/)
 
 - [Нужен толковый мастер.](https://vasilico.ru/raboty/)
+
+- [Хочу вызвать мастера из другого города для близких или квартирантов.](https://vasilico.ru/pomoshch-izdaleka/)
 
 - [Нужно вызвать сантехника для родителей.](https://vasilico.ru/sovety/santehnik-dlya-roditeley-novotitarovskaya/)
 

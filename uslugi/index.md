@@ -12,7 +12,7 @@
 
 01
 
-[Рассчитать по моему прайсу ↗](https://vasilico.ru/kalkulyator/)[Цена замены унитаза ↗](https://vasilico.ru/cena-zamena-unitaza/)
+[Рассчитать по моему прайсу ↗](https://vasilico.ru/kalkulyator/)[Цена замены унитаза ↗](https://vasilico.ru/cena-zamena-unitaza/)[Вызвать мастера из другого города ↗](https://vasilico.ru/pomoshch-izdaleka/)
 
 ![Сантехник помогает заказчице по видеосвязи](https://vasilico.ru/service-online.webp)
 01
