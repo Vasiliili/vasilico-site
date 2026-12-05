@@ -30,10 +30,22 @@ function currentEstimate(){const rows=allPriceJobs.filter(job=>selectedJobs.has(
 const taskInput=document.querySelector('#estimate-task');
 if(taskInput){
  const panel=document.querySelector('#calculator');
- const params=new URLSearchParams(location.search);
- // A service hint in an article or URL is not a user selection.
- // Only an explicitly shared calculation (?jobs=...) may restore its items.
- const preset='';
+ // New links transfer the estimate in a fragment. Keep existing query links working.
+ const fragment=location.hash.startsWith('#jobs=');
+ const query=new URLSearchParams(location.search);
+ const incoming=fragment || query.has('jobs');
+ const params=fragment ? new URLSearchParams(location.hash.slice(1))
+  : !incoming && path==='kalkulyator' && history.state?.calculatorPreset
+   ? new URLSearchParams(history.state.calculatorPreset) : query;
+ if(path==='kalkulyator' && incoming){
+  const clean=new URL(location.href);
+  if(fragment)clean.hash='';
+  if(clean.searchParams.has('jobs'))for(const key of ['jobs','qty','discount','completed'])clean.searchParams.delete(key);
+  // Retain the original preset on reload of this history entry only.
+  const calculatorPreset={};
+  for(const key of ['jobs','qty','discount','completed'])if(params.has(key))calculatorPreset[key]=params.get(key);
+  history.replaceState({...history.state,calculatorPreset},'',clean.href);
+ }
  const hasSharedEstimate=params.has('jobs')&&params.get('jobs').trim()!=='';
  if(hasSharedEstimate){
   const valid=params.get('jobs').split(',').filter(id=>allPriceJobs.some(j=>j.id===id));
@@ -98,7 +110,18 @@ if(taskInput){
   result.replaceChildren();const total=document.createElement('p');total.className='estimate-total';total.textContent=estimate.rows.length?(completedInput.checked?'Итого за работы: ':'Предварительно: ')+(estimate.from&&!completedInput.checked?'от ':'')+money(estimate.payable):'Выберите работы для расчёта';if(estimate.discount){const deduction=document.createElement('p');deduction.className='receipt-discount-summary';deduction.textContent='По прайсу: '+money(estimate.total)+' · Скидка: −'+money(estimate.discount);result.append(deduction);}result.append(total);receipt?.update({...estimate,completed:completedInput.checked});
   clear.disabled=selectedJobs.size===0;
   const full=document.querySelector('.estimate-full-link');
-  if(full){full.hidden=path==='kalkulyator';const url=new URL('/kalkulyator/',location.origin);if(preset)url.searchParams.set('service',preset);url.searchParams.set('jobs',[...selectedJobs].join(','));const quantities=[...selectedJobs].filter(id=>jobQuantity(id)>1).map(id=>id+':'+jobQuantity(id));if(quantities.length)url.searchParams.set('qty',quantities.join(','));if(estimate.discount)url.searchParams.set('discount',String(estimate.discount));if(completedInput.checked)url.searchParams.set('completed','1');full.href=url.pathname+url.search;}
+  if(full){
+   full.hidden=path==='kalkulyator';
+   full.href='/kalkulyator/';
+   if(!full.hidden && selectedJobs.size){
+    const data=new URLSearchParams({jobs:[...selectedJobs].join(',')});
+    const quantities=[...selectedJobs].filter(id=>jobQuantity(id)>1).map(id=>id+':'+jobQuantity(id));
+    if(quantities.length)data.set('qty',quantities.join(','));
+    if(estimate.discount)data.set('discount',String(estimate.discount));
+    if(completedInput.checked)data.set('completed','1');
+    full.hash=data.toString();
+   }
+  }
 
   updateSelectionButtons();
   document.querySelectorAll('[data-price-group]').forEach(group=>{

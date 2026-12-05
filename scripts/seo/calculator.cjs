@@ -7,7 +7,7 @@ function setup(route='kalkulyator',query='?jobs=0-0,0-2',service=''){
  w.eval("const path="+JSON.stringify(route)+';'+src('pricing-data.js').replace(/^.* \/\/ price-editor$/gm,'')+'\n'+src('pricing-pages.js')+'\ndocument.querySelector("main").innerHTML=renderCalculator('+JSON.stringify(service)+');\n'+src('seller-sheet.js')+'\n'+src('price-receipt.js')+'\n'+src('calculator.js'));
  return w;
 }
-const w=setup(),doc=w.document,$=s=>doc.querySelector(s),input=(s,v)=>{$(s).value=v;$(s).dispatchEvent(new w.Event('input',{bubbles:true}));},change=(s,v)=>{$(s).checked=v;$(s).dispatchEvent(new w.Event('change',{bubbles:true}));};
+const w=setup('ceny'),doc=w.document,$=s=>doc.querySelector(s),input=(s,v)=>{$(s).value=v;$(s).dispatchEvent(new w.Event('input',{bubbles:true}));},change=(s,v)=>{$(s).checked=v;$(s).dispatchEvent(new w.Event('change',{bubbles:true}));};
 assert.match($('#estimate-result').textContent,/1\s500/);
 input('#estimate-discount','200.25');assert.match($('#estimate-result').textContent,/1\s299,75/);
 assert.equal($('#estimate-completed').closest('.selection-toggle'),null);
@@ -17,8 +17,8 @@ $('.seller-sheet-close').click();assert.equal($('dialog').hasAttribute('open'),f
 input('#estimate-discount','9999');assert.match($('#estimate-result').textContent,/Итого за работы: 0 ₽/);assert.equal($('#estimate-discount').value,'1500');
 input('#estimate-discount','-2');assert.match($('#estimate-result').textContent,/1\s500/);
 input('#estimate-discount','100');change('#estimate-trip',true);assert.match($('#estimate-result').textContent,/1\s700/);change('#estimate-trip',false);
-const handoff=new URL($('.estimate-full-link').href);assert.equal(handoff.searchParams.get('discount'),'100');assert.equal(handoff.searchParams.get('completed'),'1');
-$('#estimate-clear').click();assert.equal($('#estimate-discount').value,'');assert.equal($('#estimate-completed').checked,false);assert.equal($('#estimate-receipt-open').disabled,true);
+const handoff=new URL($('.estimate-full-link').href);assert.equal(handoff.search,'');const data=new URLSearchParams(handoff.hash.slice(1));assert.equal(data.get('discount'),'100');assert.equal(data.get('completed'),'1');
+$('#estimate-clear').click();assert.equal($('.estimate-full-link').href,'https://vasilico.ru/kalkulyator/');assert.equal($('#estimate-discount').value,'');assert.equal($('#estimate-completed').checked,false);assert.equal($('#estimate-receipt-open').disabled,true);
 input('#estimate-task','фильтр');const labels=[...doc.querySelectorAll('.estimate-option')];for(const name of ['Демонтаж фильтра воды','Монтаж фильтра для глубокой очистки воды']){const label=labels.find(l=>l.textContent.includes(name));assert.ok(label,name);const c=label.querySelector('input');c.checked=true;c.dispatchEvent(new w.Event('change',{bubbles:true}));}
 assert.match($('#estimate-result').textContent,/2\s000/);assert.ok(![...doc.querySelectorAll('#estimate-receipt-paper strong,#estimate-receipt-paper dd')].some(el=>el.textContent.startsWith('от ')));input('#estimate-discount','500');assert.match($('#estimate-result').textContent,/1\s500/);
 const r=require(root+'price-receipt.js'),v={version:1,date:'2026-10-22T10:00:00.000Z',completed:true,discount:500,rows:[{name:'Демонтаж фильтра воды',amount:500,from:false},{name:'Монтаж фильтра для глубокой очистки воды',amount:1500,from:false}]};
@@ -27,7 +27,7 @@ for(const bad of [{...v,discount:2001},{...v,discount:-1},{...v,rows:[]},{...v,c
 const publicHtml=src('chek/index.html');for(const valid of [true,false]){const d=new JSDOM(publicHtml,{url:'https://vasilico.ru/chek/#r='+(valid?r.encode(v):'bad'),runScripts:'outside-only'});d.window.TextEncoder=TextEncoder;d.window.TextDecoder=TextDecoder;d.window.eval(src('price-receipt.js'));assert.equal(d.window.document.querySelector('#receipt-public-panel').hidden,!valid);assert.equal(d.window.document.querySelector('#receipt-public-error').hidden,valid);}
 const malicious={...v,rows:[{name:'<img src=x onerror=alert(1)>',amount:100,from:false}],discount:0};w.PriceReceipt.render($('#estimate-receipt-paper'),malicious);assert.equal($('#estimate-receipt-paper img'),null);
 for(const [route,service]of [['ceny',''],['cena-zamena-unitaza','zamena-unitaza']]){const other=setup(route,'',service);assert.ok(other.document.querySelector('#estimate-discount'));if(service)assert.match(other.document.querySelector('#estimate-result').textContent,/Выберите работы/);}
-const reopened=setup('kalkulyator',handoff.search);assert.equal(reopened.document.querySelector('#estimate-discount').value,'100');assert.ok(reopened.document.querySelector('.receipt-stamp'));
+const reopened=setup('kalkulyator',handoff.hash);assert.equal(reopened.location.href,'https://vasilico.ru/kalkulyator/');assert.equal(reopened.document.querySelector('.estimate-full-link').href,reopened.location.href);assert.equal(reopened.document.querySelector('#estimate-discount').value,'100');assert.ok(reopened.document.querySelector('.receipt-stamp'));
 console.log('PASS: prices, search, discounts, cap/reset, presets, trip, fullscreen return, frozen receipts, malformed links, escaping, calculator handoff');
 const clean=setup('kalkulyator',''),cd=clean.document;
 assert.equal(cd.querySelector('#estimate-options').children.length,0);assert.equal(cd.querySelector('#estimate-options').hidden,true);assert.equal(cd.querySelector('#estimate-selected').children.length,0);assert.equal(cd.querySelector('.receipt-builder').hidden,true);

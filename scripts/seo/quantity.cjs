@@ -12,8 +12,8 @@ const trip=$('#estimate-trip');trip.checked=true;trip.dispatchEvent(new w.Event(
 $('#estimate-discount').value='100';$('#estimate-discount').dispatchEvent(new w.Event('input',{bubbles:true}));result(4000);
 qty('0-0',3,'#estimate-selected');result(5000);assert.equal(d.querySelector('.price-row input[data-quantity="0-0"]').value,'3');
 assert.match($('#estimate-receipt-paper').textContent,/3 × 1\s000/);assert.match($('#estimate-receipt-paper').textContent,/2 × 300/);
-const shared=new URL($('.estimate-full-link').href);assert(shared.searchParams.get('qty').includes('0-0:3'));assert(shared.searchParams.get('qty').includes('8-0:2'));
-const reopened=setup('kalkulyator',shared.search);assert.equal(reopened.QuantityQA.estimate().payable,5000);assert.equal(reopened.QuantityQA.estimate().rows.find(j=>j.id==='0-0').quantity,3);reopened.close();
+const shared=new URL($('.estimate-full-link').href);assert.equal(shared.search,'');const fields=new URLSearchParams(shared.hash.slice(1));assert(fields.get('qty').includes('0-0:3'));assert(fields.get('qty').includes('8-0:2'));
+const reopened=setup('kalkulyator',shared.hash);assert.equal(reopened.QuantityQA.estimate().payable,5000);assert.equal(reopened.QuantityQA.estimate().rows.find(j=>j.id==='0-0').quantity,3);reopened.close();
 const r=require(path.join(root,'price-receipt.js'));const v={version:1,date:'2026-10-29T08:00:00.000Z',completed:true,discount:100,rows:[{name:'Установка смесителя',amount:3000,from:true,quantity:3,unitAmount:1000}]};assert.deepEqual(r.decode(r.encode(v)),v);assert.equal(r.totals(v).total,2900);assert.match(r.text(v),/3 × 1\s000 ₽ = 3\s000 ₽/);
 const legacy={version:1,date:'2026-10-22T10:00:00.000Z',completed:true,discount:0,rows:[{name:'Старый сохранённый расчёт',amount:3500,from:false}]};assert.deepEqual(r.decode(r.encode(legacy)),legacy);assert.equal(r.totals(legacy).total,3500);
 for(const change of [{quantity:0},{quantity:1.5},{quantity:100},{quantity:'3'},{unitAmount:500}])assert.throws(()=>r.validate({...v,rows:[{...v.rows[0],...change}]}));
