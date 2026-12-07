@@ -25,6 +25,11 @@ priceGroups.push(['Онлайн-помощь', [['Онлайн-консульт�
 priceJobNotes['Онлайн-консультация сантехника по фото и видео']='Если помощь пригодилась, об оплате договоримся после консультации.';
 priceGroups[4][1].push(["Замена конденсатора эл двигпюателя.",500,true]); // price-editor
 priceGroups[4][1][20]=[null,0]; // price-editor
+priceGroups.find(([name])=>name==='Насосы, фильтры и техника')[1].push(
+ ['Замена мембраны в гидроаккумуляторе станции водоснабжения',2000],
+ ['Подкачка воздуха в гидроаккумуляторе станции водоснабжения',500]
+);
+
 const allPriceJobs=priceGroups.flatMap(([,rows],group)=>rows.flatMap(([name,amount,from=true],index)=>name?[{id:`${group}-${index}`,name,amount,from,group}]:[]));
 const replacementJobs=replacementChoices.map(([name,parts],index)=>({id:`replacement-${index}`,name,jobs:parts.map(part=>allPriceJobs.find(job=>job.name===part).id)}));
 
